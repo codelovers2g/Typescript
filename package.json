@@ -1,0 +1,28 @@
+{
+  "name": "zenith-workspace-orchestrator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Enterprise-grade workflow orchestration platform built with TypeScript",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "typescript",
+    "dom",
+    "enterprise",
+    "architecture"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "lucide": "^1.8.0"
+  }
+}
