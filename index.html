@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Home | Intelligent Living</title>
+    <meta name="description" content="Lumina Home is your central hub for intelligent living. Manage your devices, security, and climate with ease.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">
+                <h1>Lumina Home</h1>
+                <p>Connected • Intelligent • Secure</p>
+            </div>
+            <button id="theme-toggle">
+                <i data-lucide="moon" id="theme-icon"></i>
+                <span id="theme-text">Dark Mode</span>
+            </button>
+        </header>
+
+        <main class="grid">
+            <aside>
+                <div class="panel">
+                    <h2 style="margin-bottom: 8px;">Add New Device</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 30px; font-size: 14px;">Connect a new smart appliance to your home network.</p>
+                    
+                    <div class="form-group">
+                        <label for="device-name">Device Name</label>
+                        <input type="text" id="device-name" placeholder="e.g. Living Room Lamp" autocomplete="off" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="device-area">Location</label>
+                        <select id="device-area">
+                            <option value="Living Room">Living Room</option>
+                            <option value="Kitchen">Kitchen</option>
+                            <option value="Bedroom">Bedroom</option>
+                            <option value="Office">Home Office</option>
+                            <option value="Garden">Outdoor Garden</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="device-type">Device Type</label>
+                        <select id="device-type">
+                            <option value="Lighting">Lighting</option>
+                            <option value="Climate">Climate Control</option>
+                            <option value="Security">Home Security</option>
+                            <option value="Entertainment">Entertainment</option>
+                        </select>
+                    </div>
+
+                    <button id="add-device" class="btn-primary">
+                        <i data-lucide="plus-circle" style="width: 18px; height: 18px; vertical-align: middle; margin-right: 8px;"></i>
+                        Connect Device
+                    </button>
+                </div>
+            </aside>
+
+            <section>
+                <div id="device-display" class="device-grid">
+                    <!-- Smart devices will be rendered here -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
